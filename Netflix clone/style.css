@@ -1,0 +1,125 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(assets/images/bg.jpg.jpg);
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+}
+
+.main .box {
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    background-color: black;
+    opacity: 0.44;
+
+}
+
+nav {
+    display: flex;
+    max-width: 75vw;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+}
+
+span img {
+    color: red;
+    width: 144px;
+    position: relative;
+    z-index: 10;
+
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    color: white;
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+
+
+.hero> :first-child {
+    font-weight: bolder;
+    font-size: 48px;
+}
+
+.hero :nth-child(2) {
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.hero :nth-child(3) {
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.line {
+    background-color: rgb(35, 34, 34);
+    height: 8px;
+}
+
+.btn{
+    padding: 3px 8px;
+    font-weight: 400;
+    color: white;
+    border-radius: 4px;
+    border: 1px solid white;
+    cursor: pointer;
+    background-color: rgba(248, 243, 243, 0.021);
+}
+
+.btn-red{
+    background-color: red;
+    padding: 3px 24px;
+    font-weight: 400;
+    font-size: 20px;
+    border-radius: 4px;
+    color: white;
+}
+
+.herobuttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+
+.main input{
+    padding: 7px 104px 8px 4px;
+    color: white;
+    font-weight: 900;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(248, 238, 238, 0.5);
+}
+.btn-red-sm{
+
+ background-color: red;
+ color: white;
+}
